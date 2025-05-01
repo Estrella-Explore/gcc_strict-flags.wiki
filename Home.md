@@ -1,0 +1,1 @@
+For a detailed wiki see: https://deepwiki.com/Estrella-Explore/gcc_strict-flags
